@@ -473,3 +473,251 @@ footer {
         padding: 22px;
     }
 }
+
+/* ==================================
+   PROJECTS PAGE
+   ================================== */
+
+.projects-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6% 80px;
+}
+
+/* Project filters */
+
+.project-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.filter-btn.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+/* Project cards */
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.project-card {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    scroll-margin-top: 25px;
+    transition: border-color 0.3s ease;
+    animation: fadeIn 0.5s ease;
+}
+
+.project-card:hover {
+    border-color: var(--accent);
+}
+
+.project-card[hidden] {
+    display: none;
+}
+
+/* Project images */
+
+.project-image {
+    min-height: 280px;
+    overflow: hidden;
+    background: #1b2032;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 280px;
+    background: #101320;
+    color: var(--muted);
+}
+
+.project-placeholder span {
+    font-size: 65px;
+    margin-bottom: 12px;
+}
+
+/* Project content */
+
+.project-content {
+    padding: 30px;
+}
+
+.project-number {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project-content h2 {
+    font-size: 27px;
+    line-height: 1.3;
+    margin: 12px 0 16px;
+}
+
+.project-content p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* Technology tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.project-tags span {
+    background: #7c3aed18;
+    border: 1px solid #7c3aed35;
+    color: var(--accent);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* Incomplete project status */
+
+.status-incomplete {
+    display: inline-block;
+    color: #fbbf24;
+    background: #fbbf2415;
+    border: 1px solid #fbbf2430;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* Expandable project details */
+
+.project-details {
+    margin-top: 18px;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+}
+
+.project-details summary {
+    color: var(--accent);
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.project-details p {
+    margin-top: 12px;
+}
+
+/* Contribution bar */
+
+.contribution {
+    margin: 22px 0;
+}
+
+.contribution-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.contribution-label strong {
+    color: var(--accent);
+}
+
+.contribution-track {
+    height: 8px;
+    background: var(--background);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.contribution-fill {
+    width: 30%;
+    height: 100%;
+    background: linear-gradient(90deg, #7c3aed, #a78bfa);
+    border-radius: 10px;
+    animation: fillContribution 1.2s ease;
+}
+
+@keyframes fillContribution {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 30%;
+    }
+}
+
+/* Projects page - mobile */
+
+@media (max-width: 768px) {
+
+    .project-card {
+        grid-template-columns: 1fr;
+    }
+
+    .project-image {
+        height: 240px;
+        min-height: 0;
+    }
+
+    .project-placeholder {
+        min-height: 180px;
+    }
+
+    .project-content {
+        padding: 22px;
+    }
+
+    .project-filters {
+        justify-content: center;
+    }
+}

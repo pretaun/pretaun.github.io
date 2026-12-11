@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ali Mardanli</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">AM.</a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li>
+                    <a href="projects.html" class="active">Projects</a>
+                </li>
+                <li>
+                    <a href="https://github.com/pretaun"
+                       target="_blank"
+                       rel="noopener noreferrer">GitHub ↗</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="projects-page">
+
+        <section class="page-heading">
+            <span class="greeting">MY WORK / 2026</span>
+            <h1>Project <span>Showcase.</span></h1>
+            <p>
+                My practical experiences and academic projects
+                at ADA University.
+            </p>
+        </section>
+
+        <!-- Project filters -->
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn" data-filter="logic">
+                Digital Logic
+            </button>
+
+            <button class="filter-btn" data-filter="coding">
+                Coding
+            </button>
+
+            <button class="filter-btn" data-filter="robotics">
+                Robotics
+            </button>
+        </div>
+
+        <section class="project-list">
+
+            <!-- PROJECT 1 -->
+
+            <article class="project-card"
+                     id="logic-gates"
+                     data-category="logic">
+
+                <div class="project-image">
+                    <img src="images/logic-gates.jpg"
+                         alt="Our logic gates project">
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-number">PROJECT 01</span>
+
+                    <h2>Logic Gates</h2>
+
+                    <p>
+                        Our first SITE 1101 project focused on three
+                        fundamental logic gates: NOT, AND and OR.
+                        My individual responsibility was the AND gate.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Digital Logic</span>
+                        <span>AND Gate</span>
+                        <span>Boolean Logic</span>
+                    </div>
+
+                    <details class="project-details">
+                        <summary>My contribution and learning</summary>
+
+                        <p>
+                            I was responsible for the AND gate.
+                            The AND gate produces an output of 1
+                            only when both inputs are 1.
+                            This project introduced me to the
+                            basic principles of digital computing.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+            <!-- PROJECT 2 -->
+
+            <article class="project-card"
+                     id="hour-of-code"
+                     data-category="coding">
+
+                <div class="project-placeholder">
+                    <span>💻</span>
+                    <p>Hour of Code</p>
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-number">PROJECT 02</span>
+
+                    <h2>Hour of Code</h2>
+
+                    <span class="status-incomplete">
+                        Not Completed
+                    </span>
+
+                    <p>
+                        Hour of Code was the second project
+                        assigned in SITE 1101. Unfortunately,
+                        my team and I did not carry out this
+                        project.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Programming</span>
+                        <span>Computational Thinking</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <!-- PROJECT 3 -->
+
+            <article class="project-card"
+                     id="robotics"
+                     data-category="robotics">
+
+                <div class="project-image">
+                    <img src="images/robotics.jpg"
+                         alt="Team 58 LEGO Mindstorms EV3 robot">
+                </div>
+
+                <div class="project-content">
+
+                    <span class="project-number">
+                        PROJECT 03 / TEAM 58
+                    </span>
+
+                    <h2>Autonomous Line-Following Robot</h2>
+
+                    <p>
+                        Our team built a LEGO Mindstorms EV3
+                        robot programmed in MakeCode JavaScript.
+                        Its task was to autonomously follow a
+                        predefined simple line path using
+                        reflected light readings.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>LEGO Mindstorms EV3</span>
+                        <span>MakeCode</span>
+                        <span>JavaScript</span>
+                        <span>Light Sensor</span>
+                    </div>
+
+                    <div class="contribution">
+
+                        <div class="contribution-label">
+                            <span>My contribution</span>
+                            <strong>30%</strong>
+                        </div>
+
+                        <div class="contribution-track">
+                            <div class="contribution-fill"></div>
+                        </div>
+
+                    </div>
+
+                    <details class="project-details">
+
+                        <summary>My role in Team 58</summary>
+
+                        <p>
+                            I collaborated with Nihat on
+                            developing, testing and troubleshooting
+                            the robot's code. My contribution
+                            accounted for 30% of the project.
+                        </p>
+
+                    </details>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Ali Mardanli. All rights reserved.</p>
+        <p>SITE 1101 — Personal Portfolio</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
