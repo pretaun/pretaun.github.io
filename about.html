@@ -26,6 +26,91 @@
         </nav>
     </header>
 
+<section class="quest-section" id="player-quest">
+
+    <span class="greeting">BONUS LEVEL / INTERACTIVE</span>
+    <h2>🎮 Player Quest</h2>
+
+    <p>Explore my portfolio, earn XP and unlock achievements.</p>
+
+    <div class="quest-dashboard">
+
+        <div class="quest-stats">
+            <div>
+                <small>PLAYER LEVEL</small>
+                <h3 id="player-level">01</h3>
+            </div>
+
+            <div>
+                <small>EXPERIENCE</small>
+                <h3 id="xp-count">0 XP</h3>
+            </div>
+        </div>
+
+        <div class="xp-track">
+            <div id="xp-fill"></div>
+        </div>
+
+        <p id="xp-progress">0 / 500 XP</p>
+
+        <div class="quest-list">
+
+            <a href="#my-story" class="quest-task"
+               data-quest="background">
+                <span>👤 Discover my background</span>
+                <strong>+100 XP</strong>
+            </a>
+
+            <a href="#skill-tree" class="quest-task"
+               data-quest="skills">
+                <span>🧠 Explore my skills</span>
+                <strong>+100 XP</strong>
+            </a>
+
+            <a href="projects.html#logic-gates"
+               class="quest-task" data-quest="logic">
+                <span>⚡ Discover Logic Gates</span>
+                <strong>+100 XP</strong>
+            </a>
+
+            <a href="projects.html#robotics"
+               class="quest-task" data-quest="robotics">
+                <span>🤖 Explore Robotics</span>
+                <strong>+100 XP</strong>
+            </a>
+
+        </div>
+
+        <div class="logic-challenge">
+
+            <span class="greeting">FINAL BOSS</span>
+
+            <h3>Logic Challenge</h3>
+
+            <p>What is the output of an AND gate
+               when both inputs are 1?</p>
+
+            <div class="challenge-buttons">
+                <button data-answer="0">0</button>
+                <button data-answer="1">1</button>
+            </div>
+
+            <p id="challenge-feedback" aria-live="polite"></p>
+
+        </div>
+
+        <div id="achievement-unlocked" hidden>
+            <span>🏆</span>
+            <h2>Portfolio Master</h2>
+            <p>Congratulations! All quests completed.</p>
+        </div>
+
+        <button id="reset-quest">↻ Reset Progress</button>
+
+    </div>
+
+</section>
+
     <main class="about-page">
 
         <section class="page-heading">
@@ -65,7 +150,7 @@
             <div class="about-content">
 
                 <section class="content-card">
-                    <h2>My Story</h2>
+                    <h2 id="my-story">My Story</h2>
 
                     <p>
                         My name is Ali Mardanli. I am a first-year
@@ -85,7 +170,7 @@
 
                 <section class="content-card">
 
-                    <h2>Skill Tree</h2>
+                    <h2 id="skill-tree">Skill Tree</h2>
                     <p>Click on a skill to discover more.</p>
 
                     <details class="skill-item">
