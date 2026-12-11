@@ -270,3 +270,206 @@ footer {
         scroll-behavior: auto !important;
     }
 }
+
+/* ==================================
+   ABOUT PAGE
+   ================================== */
+
+.about-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 65px 6% 80px;
+}
+
+.page-heading {
+    margin-bottom: 45px;
+    animation: fadeIn 0.8s ease;
+}
+
+.page-heading h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.page-heading h1 span {
+    color: var(--accent);
+}
+
+.page-heading p {
+    color: var(--muted);
+}
+
+/* Player profile */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.player-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+}
+
+.player-photo {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 30px #7c3aed40;
+    margin-bottom: 18px;
+}
+
+.level-tag {
+    display: inline-block;
+    background: #7c3aed20;
+    color: var(--accent);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 12px;
+}
+
+.player-info {
+    text-align: left;
+    border-top: 1px solid var(--border);
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+.player-info p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 16px;
+}
+
+.player-info h3 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* About content */
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.content-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.content-card h2 {
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.content-card p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+/* Interactive skill tree */
+
+.skill-item {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-top: 12px;
+    padding: 15px;
+    transition: border-color 0.3s ease;
+}
+
+.skill-item:hover,
+.skill-item[open] {
+    border-color: var(--accent);
+}
+
+.skill-item summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.skill-item p {
+    margin: 12px 0 0;
+    font-size: 14px;
+}
+
+/* Achievement collection */
+
+.achievements {
+    margin-top: 55px;
+}
+
+.achievements h2 {
+    margin-bottom: 25px;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.achievement-card {
+    background: linear-gradient(
+        145deg, #171329, var(--surface)
+    );
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.achievement-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px #7c3aed25;
+}
+
+.achievement-card span {
+    font-size: 35px;
+}
+
+.achievement-card h3 {
+    margin-top: 10px;
+}
+
+.achievement-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* About page - mobile */
+
+@media (max-width: 768px) {
+
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading {
+        text-align: center;
+    }
+
+    .content-card {
+        padding: 22px;
+    }
+}
