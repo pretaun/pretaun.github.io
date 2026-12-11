@@ -7,8 +7,12 @@
     <meta name="description" content="Personal portfolio of Ali Mardanli, Information Technologies student at ADA University.">
     <title>Ali Mardanli | Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/enhancements.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="js/theme.js"></script>
 </head>
 <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
 
     <header>
         <nav class="navbar">
@@ -26,6 +30,7 @@
                     </a>
                 </li>
             </ul>
+            <button id="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">☀</button>
         </nav>
     </header>
 
@@ -39,7 +44,7 @@
 
                 <h1>I'm Ali <span>Mardanli.</span></h1>
 
-                <h2>Information Technologies Student</h2>
+                <h2><span id="typing-text" aria-hidden="true">Information Technologies Student</span><span class="sr-only">Information Technologies Student</span></h2>
 
                 <p>
                     I'm a first-year student at ADA University.
@@ -101,7 +106,9 @@
         <p>SITE 1101 — Personal Portfolio</p>
     </footer>
 
+    <button id="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
     <script src="js/script.js"></script>
+    <script src="js/enhancements.js"></script>
 
 </body>
 </html>

@@ -6,8 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Ali Mardanli</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/enhancements.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="js/theme.js"></script>
 </head>
 <body>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
 
     <header>
         <nav class="navbar">
@@ -23,6 +27,7 @@
                        rel="noopener noreferrer">GitHub ↗</a>
                 </li>
             </ul>
+            <button id="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">☀</button>
         </nav>
     </header>
 
@@ -249,7 +254,9 @@
         <p>SITE 1101 — Personal Portfolio</p>
     </footer>
 
+    <button id="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
     <script src="js/script.js"></script>
+    <script src="js/enhancements.js"></script>
 
 </body>
 </html>

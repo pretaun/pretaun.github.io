@@ -1,0 +1,51 @@
+/* Optional portfolio enhancements, separate from the original layout. */
+html.light-mode {
+    --background: #f8fafc; --surface: #fff; --accent: #6d28d9;
+    --primary: #6d28d9; --text: #172033; --muted: #475569; --border: #d6ddeb;
+    color-scheme: light;
+}
+html { color-scheme: dark; }
+html.light-mode .achievement-card, html.light-mode .project-placeholder,
+html.light-mode .logic-challenge { background: #f0ebff; }
+html.light-mode .level-tag, html.light-mode .project-tags span { color: #6d28d9; }
+html.light-mode .status-incomplete { color: #854d0e; }
+html.light-mode #achievement-unlocked { color: #854d0e; }
+html.light-mode .quest-task.completed strong { color: #166534; }
+html.light-mode #challenge-feedback[style*="74, 222, 128"] { color: #166534 !important; }
+html.light-mode #challenge-feedback[style*="248, 113, 113"] { color: #b91c1c !important; }
+body { position: relative; }
+header, main, footer { position: relative; z-index: 1; }
+#particle-canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+#theme-toggle, #back-to-top { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); color: var(--accent); font-size: 22px; cursor: pointer; flex-shrink: 0; }
+#theme-toggle:hover, #back-to-top:hover { border-color: var(--accent); }
+#back-to-top { position: fixed; bottom: 22px; right: 22px; z-index: 5; background: var(--primary); color: white; box-shadow: 0 4px 20px #0004; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.hero h2 { min-height: 3.4em; }
+#typing-text { border-right: 2px solid var(--accent); padding-right: 4px; overflow-wrap: anywhere; }
+.reveal-ready { opacity: 0; transform: translateY(20px); transition: opacity .65s ease, transform .65s ease; }
+.reveal-ready.is-visible { opacity: 1; transform: none; }
+.photo-button { display: block; position: relative; width: 100%; height: 100%; min-height: inherit; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.photo-hint { position: absolute; bottom: 12px; right: 12px; color: white; background: #090c15cc; padding: 5px 10px; border-radius: 8px; font-size: 12px; }
+#image-modal { position: fixed; inset: 0; margin: auto; padding: 12px; border: 1px solid var(--accent); border-radius: 16px; background: var(--surface); max-width: 94vw; max-height: 92vh; overflow: auto; }
+#image-modal::backdrop { background: #050811e8; }
+#modal-image { display: block; max-width: 88vw; max-height: 80vh; object-fit: contain; }
+#close-modal { display: block; margin: 0 0 8px auto; font-size: 28px; border: 0; background: transparent; color: var(--text); cursor: pointer; }
+.logic-simulator-section { margin-top: 60px; }
+.logic-simulator-section h2 { font-size: clamp(25px,4vw,36px); margin: 10px 0; }
+.logic-simulator-section p { color: var(--muted); }
+.simulator-card { margin-top: 25px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.simulator-controls { display: grid; align-content: start; gap: 10px; }
+.simulator-controls label { color: var(--muted); font-size: 14px; }
+.simulator-controls select, .binary-switch { background: var(--background); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 12px; font: inherit; cursor: pointer; }
+#input-b-group { display: grid; gap: 10px; }
+.binary-switch[aria-pressed=true] { background: var(--primary); color: white; }
+.simulator-output { display: grid; align-content: center; gap: 15px; }
+.simulator-box { background: var(--background); border: 1px solid var(--border); border-radius: 14px; padding: 22px; text-align: center; }
+.simulator-box small { color: var(--muted); letter-spacing: 2px; }
+#logic-output { font-size: 60px; font-weight: bold; color: var(--accent); }
+#logic-led { display: inline-block; width: 22px; height: 22px; background: #475569; border-radius: 50%; }
+#logic-led.on { background: #22c55e; box-shadow: 0 0 24px #22c55e; }
+@media(max-width:768px) { .navbar { gap: 12px; } .nav-links { flex: 1; } .simulator-card { grid-template-columns: 1fr; padding: 20px; } .hero h2 { min-height: 3.4em; } }
+@media(prefers-reduced-motion: reduce) { .reveal-ready { opacity: 1; transform: none; } #typing-text { border: 0; } }
